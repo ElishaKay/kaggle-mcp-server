@@ -82,3 +82,8 @@ This project provides an MCP (Model Context Protocol) server for interacting wit
      Never commit your kaggle.json file.
      
      Ensure the .kaggle folder has restricted permissions.
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/pramod-kaggle).
+
